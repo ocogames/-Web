@@ -1,5 +1,12 @@
 # web
 
+## ホームページ
+
+- ocogames: https://ocogames.github.io/web/
+- 一撃地雷リバーシ: https://ocogames.github.io/web/ichigeki-jirai-reversi/
+
+GitHub Pages は `main` ブランチのルートから公開します。既存の法務ページとJSON設定のURLを維持してください。
+
 ## 一撃地雷リバーシ
 
 Android版プライバシーポリシーのURL：

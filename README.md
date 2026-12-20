@@ -10,6 +10,10 @@ iOS版プライバシーポリシーのURL：
 
 https://ocogames.github.io/web/ichigeki-jirai-reversi/ios/privacy-policy/
 
+iOS版サポートURL：
+
+https://ocogames.github.io/web/ichigeki-jirai-reversi/ios/support/
+
 Android版利用規約のURL：
 
 https://ocogames.github.io/web/ichigeki-jirai-reversi/android/terms/

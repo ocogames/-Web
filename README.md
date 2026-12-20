@@ -4,6 +4,8 @@
 
 - ocogames: https://ocogames.github.io/web/
 - 一撃地雷リバーシ: https://ocogames.github.io/web/ichigeki-jirai-reversi/
+- Draw & Battle: https://ocogames.github.io/web/draw-battle/
+- app-ads.txt: https://ocogames.github.io/app-ads.txt
 
 GitHub Pages は `main` ブランチのルートから公開します。既存の法務ページとJSON設定のURLを維持してください。
 

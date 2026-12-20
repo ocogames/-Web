@@ -61,25 +61,13 @@ img {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  color: var(--ink);
-  font-size: 19px;
-  font-weight: 900;
-  letter-spacing: -.04em;
   text-decoration: none;
 }
 
-.brand-mark {
-  display: grid;
-  width: 30px;
-  height: 30px;
-  place-items: center;
-  border: 2px solid currentColor;
-  border-radius: 50% 50% 45% 45%;
-  background: var(--lime);
-  font-size: 16px;
-  line-height: 1;
-  transform: rotate(-8deg);
+.brand img {
+  width: 112px;
+  max-height: 72px;
+  object-fit: contain;
 }
 
 .header-link {
@@ -315,6 +303,12 @@ img {
 
 .game-page .brand {
   color: var(--white);
+}
+
+.game-page .brand img {
+  padding: 4px;
+  border-radius: 8px;
+  background: var(--white);
 }
 
 .game-page .header-link {
